@@ -1,5 +1,7 @@
 # Fusion Physics Portfolio
 
+> Source code, reports, and figures are being uploaded. The repository setup is still in progress.
+
 Computational studies of magnetic confinement and plasma kinetics by **Manav Thompson**, an Easton Area High School student taking physics at Lafayette College.
 
 The projects connect numerical models with analytic checks: tokamak equilibrium, charged-particle motion, electrostatic instabilities, and extensions toward fusion transport. Each study includes source code, saved results, and a report describing its assumptions and limitations.

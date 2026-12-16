@@ -1,7 +1,5 @@
 # Fusion Physics Portfolio
 
-> **Upload in progress:** The source code and reports are available. Saved figures and simulation data are still being transferred.
-
 I’m **Manav Thompson**, an Easton Area High School student taking physics at Lafayette College. I put this portfolio together to explore plasma physics and magnetic-confinement fusion through computational models.
 
 My studies cover tokamak equilibrium, charged-particle motion, electrostatic instabilities, and fusion transport. I compare the models with analytic results and record where they agree, where they break down, and what I would test next. Each study includes source code, saved results, and a write-up of its methods and limitations.

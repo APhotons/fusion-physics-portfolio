@@ -1,15 +1,15 @@
 # Reading guide for the fusion portfolio
 
-For Manav Thompson. Prepared December 2026, with the PPPL High School Summer Internship deadline (March 1, 2027) in mind.
+Background reading for the computational studies in this portfolio, organized by module.
 
-Every source below was checked by opening its publisher page, table of contents, archive record or the document itself in December 2026. Chapter and section numbers come from the publisher's own table of contents unless a line says otherwise.
+The list includes introductory lectures, textbook chapters, and research papers. Edition-specific page references and access information are retained from the study notes; access may change.
 
 ## How to use this guide
 
 - Each module has three to six sources, in the order to read them: one gentle introduction, one standard textbook chapter, then one or two papers or sets of lecture notes.
-- **FREE** means a legal free copy exists at the link given. **LIBRARY** means it is a paid book or paywalled paper: try Lafayette's Skillman Library (SpringerLink, Cambridge Core and AIP access usually come through the college login), interlibrary loan, or ask the author for a copy. No pirate PDF links are given on purpose, even where a search turns them up.
+- **FREE** identifies a linked open copy. **LIBRARY** identifies a book or paper that may require library access, interlibrary loan, or an author copy.
 - Reading times assume careful reading with a pencil: about 20 pages per hour for gentle material, about 8 to 10 pages per hour for textbook chapters with equations, and 1 to 3 hours per research paper. Double them if you work the derivations yourself, which is the best use of the time.
-- Your PHYS 152 (E&M) background covers everything in the gentle sources. The textbook chapters lean on vector calculus (div, grad, curl in cylindrical coordinates) and, for Landau damping, a little complex analysis; Chen explains the complex-analysis step in words, so start there.
+- The introductory sources assume undergraduate electricity and magnetism. The textbook chapters use vector calculus (div, grad, curl in cylindrical coordinates) and, for Landau damping, some complex analysis; Chen introduces the complex-analysis step in words.
 
 ## The core shelf (used across modules)
 
@@ -169,9 +169,9 @@ If you buy only one book, buy Chen. If you can borrow a second, borrow Freidberg
 
 ---
 
-## A minimum path before March 1 (about 20 hours)
+## A short reading path (about 20 hours)
 
-If time is short, this set covers every module at a level you can defend in an interview:
+This sequence introduces the main concepts behind the core studies:
 
 1. PPPL 2025 intro course: Paz-Soldan "Intro to Fusion", Clauser "Tokamaks", LeViness "Single Particle Motion" (3 hours, free).
 2. Chen §2.2 to §2.8.1, §4.9, §6.6, §7.4 to §7.6 (6 hours).

@@ -4,6 +4,8 @@ I’m **Manav Thompson**, an Easton Area High School student taking physics at L
 
 My studies cover tokamak equilibrium, charged-particle motion, electrostatic instabilities, and fusion transport. I compare the models with analytic results and record where they agree, where they break down, and what I would test next. Each study includes source code, saved results, and a write-up of its methods and limitations.
 
+**Interactive version:** [site/index.html](site/index.html) has a project gallery and two live simulations, a Lawson-criterion calculator and a tokamak orbit launcher. With GitHub Pages turned on for this repository, it opens at https://aphotons.github.io/fusion-physics-portfolio/site/.
+
 ## Start with these studies
 
 | Study | Question | Reference result from the saved study | Explore |

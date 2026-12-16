@@ -1,0 +1,28 @@
+{
+ "phi0_zero": {
+  "N": 4320,
+  "n_lost_new": 359,
+  "n_lost_old": 359,
+  "verdicts_differ": 0,
+  "loss_time_median_rel_diff": 0.0,
+  "total_peaked_new": 0.009144500036980988,
+  "total_peaked_old": 0.009144500036980988,
+  "dE_max": 8.489869075534173e-05,
+  "wall_s": 55.3993706703186,
+  "t_max_us": 40.0,
+  "dt_ns": 4.0
+ },
+ "phi0_random": {
+  "N": 4320,
+  "n_lost_new": 359,
+  "n_lost_old": 359,
+  "verdicts_differ": 0,
+  "loss_time_median_rel_diff": 0.0,
+  "total_peaked_new": 0.009144500036980988,
+  "total_peaked_old": 0.009144500036980988,
+  "dE_max": 8.489869075534173e-05,
+  "wall_s": 52.108935594558716,
+  "t_max_us": 40.0,
+  "dt_ns": 4.0
+ }
+}

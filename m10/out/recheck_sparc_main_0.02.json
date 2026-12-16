@@ -1,0 +1,14 @@
+{
+ "machine": "sparc",
+ "delta0": 0.02,
+ "dt_old_ns": 8.0,
+ "dt_new_ns": 4.0,
+ "n_checked": 73,
+ "n_ripple_lost_checked": 13,
+ "n_confined_checked": 60,
+ "verdicts_differ": 1,
+ "lost_old_confined_new": 0,
+ "confined_old_lost_new": 1,
+ "dE_max_new": 0.0003264249426215837,
+ "wall_s": 66.62573194503784
+}

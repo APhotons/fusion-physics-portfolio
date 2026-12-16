@@ -1,0 +1,6 @@
+-r requirements.txt
+# TokaMaker design studies (Linux/WSL)
+OpenFUSIONToolkit==26.9
+triangle
+# Compiled particle kernels in the ripple studies
+numba

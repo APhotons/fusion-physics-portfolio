@@ -1,0 +1,40 @@
+[
+ {
+  "tag": "neg",
+  "E_keV": 100.0,
+  "psiN": 0.3,
+  "lam": 0.2978870245280464,
+  "dt_s": 1.1302344668270719e-09,
+  "steps_per_gyration": 25,
+  "nsteps": 71758,
+  "t_end_s": 8.109940904994313e-05,
+  "bounce_time_gc_s": 6.238744551970913e-05,
+  "width_gc_m": 0.031196602826301323,
+  "width_fo_m": 0.031268023238625986,
+  "width_first_order_m": 0.0319846752659204,
+  "max_rel_dE": 1.5987211554602254e-14,
+  "mu_rel_oscillation_pk2pk": 0.006753157488337906,
+  "mu_rel_drift_windows": -0.001098314386311472,
+  "max_dPphi_over_Qpsiax": 7.088148482762439e-07,
+  "runtime_s": 34.03713774681091
+ },
+ {
+  "tag": "neg",
+  "E_keV": 10.0,
+  "psiN": 0.3,
+  "lam": 0.2978870245280464,
+  "dt_s": 1.1302344668270719e-09,
+  "steps_per_gyration": 25,
+  "nsteps": 226551,
+  "t_end_s": 0.0002560540533424397,
+  "bounce_time_gc_s": 0.0001969666963925525,
+  "width_gc_m": 0.009800060610681172,
+  "width_fo_m": 0.009803117193968092,
+  "width_first_order_m": 0.01011444240611602,
+  "max_rel_dE": 4.5075054799781356e-14,
+  "mu_rel_oscillation_pk2pk": 0.0021355100810667824,
+  "mu_rel_drift_windows": -0.0003491162584141616,
+  "max_dPphi_over_Qpsiax": 7.112000980286577e-08,
+  "runtime_s": 105.21665811538696
+ }
+]

@@ -1,0 +1,32 @@
+{
+ "machine": "sparc",
+ "tag": "main2",
+ "n_confined_at_0": 266,
+ "n_trapped": 105,
+ "by_delta": {
+  "0.005": {
+   "n_trapped_gwb_stochastic": 29,
+   "n_trapped_not_stochastic": 76,
+   "lost_among_stochastic": 5,
+   "lost_among_trapped_not_stochastic": 2,
+   "lost_among_passing": 1,
+   "n_ripple_lost": 8
+  },
+  "0.01": {
+   "n_trapped_gwb_stochastic": 34,
+   "n_trapped_not_stochastic": 71,
+   "lost_among_stochastic": 11,
+   "lost_among_trapped_not_stochastic": 4,
+   "lost_among_passing": 1,
+   "n_ripple_lost": 16
+  },
+  "0.02": {
+   "n_trapped_gwb_stochastic": 36,
+   "n_trapped_not_stochastic": 69,
+   "lost_among_stochastic": 15,
+   "lost_among_trapped_not_stochastic": 5,
+   "lost_among_passing": 2,
+   "n_ripple_lost": 22
+  }
+ }
+}

@@ -1,0 +1,789 @@
+{
+ "validation_plasma_oscillation": {
+  "B0z_equals_omega_c": 0.0,
+  "modes": {
+   "(1,0)": {
+    "k_lambda_unit": 0.09817,
+    "k_dx": 0.0982,
+    "angle_deg": 0.0,
+    "omega_fit": 0.998924,
+    "omega_fit_err": 3e-07,
+    "omega_fft_peak": 0.998922,
+    "omega_theory_continuum": 1.0,
+    "rel_error_vs_continuum_pct": -0.1076,
+    "omega_theory_grid_and_leapfrog": 0.998899,
+    "rel_error_vs_grid_theory_pct": 0.0024
+   },
+   "(1,1)": {
+    "k_lambda_unit": 0.13884,
+    "k_dx": 0.1388,
+    "angle_deg": 45.0,
+    "omega_fit": 0.998062,
+    "omega_fit_err": 2e-07,
+    "omega_fft_peak": 0.998062,
+    "omega_theory_continuum": 1.0,
+    "rel_error_vs_continuum_pct": -0.1938,
+    "omega_theory_grid_and_leapfrog": 0.998097,
+    "rel_error_vs_grid_theory_pct": -0.0035
+   },
+   "(2,3)": {
+    "k_lambda_unit": 0.35397,
+    "k_dx": 0.354,
+    "angle_deg": 56.31,
+    "omega_fit": 0.986435,
+    "omega_fit_err": 2.9e-06,
+    "omega_fft_peak": 0.986435,
+    "omega_theory_continuum": 1.0,
+    "rel_error_vs_continuum_pct": -1.3565,
+    "omega_theory_grid_and_leapfrog": 0.986735,
+    "rel_error_vs_grid_theory_pct": -0.0304
+   }
+  },
+  "energy": {
+   "total_energy_initial": 16.67877102,
+   "max_rel_change_total_energy": 0.0025569,
+   "field_energy_peak": 16.66838494,
+   "note": "cold plasma, so total energy is only the seeded perturbation energy"
+  },
+  "grid": "64 x 64 cells, dx = 1, box 64 x 64",
+  "particles": 65536,
+  "loading": "quiet lattice, 16 per cell, cold, delta n / n = 0.01 per mode",
+  "dt": 0.05,
+  "t_max": 99.99999999999646,
+  "momentum_max_abs": 0.0,
+  "runtime_s": 10.6
+ },
+ "validation_upper_hybrid": {
+  "wc_0.5": {
+   "B0z_equals_omega_c": 0.5,
+   "modes": {
+    "(1,0)": {
+     "k_lambda_unit": 0.09817,
+     "k_dx": 0.0982,
+     "angle_deg": 0.0,
+     "omega_fit": 1.117011,
+     "omega_fit_err": 1e-07,
+     "omega_fft_peak": 1.117009,
+     "omega_theory_continuum": 1.118034,
+     "rel_error_vs_continuum_pct": -0.0915,
+     "omega_theory_grid_and_leapfrog": 1.117102,
+     "rel_error_vs_grid_theory_pct": -0.0082
+    },
+    "(1,1)": {
+     "k_lambda_unit": 0.13884,
+     "k_dx": 0.1388,
+     "angle_deg": 45.0,
+     "omega_fit": 1.116244,
+     "omega_fit_err": 1.2e-06,
+     "omega_fft_peak": 1.116244,
+     "omega_theory_continuum": 1.118034,
+     "rel_error_vs_continuum_pct": -0.1601,
+     "omega_theory_grid_and_leapfrog": 1.116385,
+     "rel_error_vs_grid_theory_pct": -0.0126
+    },
+    "(2,3)": {
+     "k_lambda_unit": 0.35397,
+     "k_dx": 0.354,
+     "angle_deg": 56.31,
+     "omega_fit": 1.10619,
+     "omega_fit_err": 2.25e-05,
+     "omega_fft_peak": 1.106196,
+     "omega_theory_continuum": 1.118034,
+     "rel_error_vs_continuum_pct": -1.0594,
+     "omega_theory_grid_and_leapfrog": 1.106237,
+     "rel_error_vs_grid_theory_pct": -0.0042
+    }
+   },
+   "energy": {
+    "total_energy_initial": 20.86980097,
+    "max_rel_change_total_energy": 0.0152525,
+    "field_energy_peak": 16.67771822,
+    "note": "cold plasma, so total energy is only the seeded perturbation energy"
+   },
+   "runtime_s": 11.3
+  },
+  "wc_1.0": {
+   "B0z_equals_omega_c": 1.0,
+   "modes": {
+    "(1,0)": {
+     "k_lambda_unit": 0.09817,
+     "k_dx": 0.0982,
+     "angle_deg": 0.0,
+     "omega_fit": 1.413209,
+     "omega_fit_err": 1e-07,
+     "omega_fft_peak": 1.413209,
+     "omega_theory_continuum": 1.414214,
+     "rel_error_vs_continuum_pct": -0.071,
+     "omega_theory_grid_and_leapfrog": 1.413656,
+     "rel_error_vs_grid_theory_pct": -0.0317
+    },
+    "(1,1)": {
+     "k_lambda_unit": 0.13884,
+     "k_dx": 0.1388,
+     "angle_deg": 45.0,
+     "omega_fit": 1.412585,
+     "omega_fit_err": 2e-06,
+     "omega_fft_peak": 1.412584,
+     "omega_theory_continuum": 1.414214,
+     "rel_error_vs_continuum_pct": -0.1152,
+     "omega_theory_grid_and_leapfrog": 1.41309,
+     "rel_error_vs_grid_theory_pct": -0.0357
+    },
+    "(2,3)": {
+     "k_lambda_unit": 0.35397,
+     "k_dx": 0.354,
+     "angle_deg": 56.31,
+     "omega_fit": 1.404734,
+     "omega_fit_err": 3.13e-05,
+     "omega_fft_peak": 1.404742,
+     "omega_theory_continuum": 1.414214,
+     "rel_error_vs_continuum_pct": -0.6703,
+     "omega_theory_grid_and_leapfrog": 1.405084,
+     "rel_error_vs_grid_theory_pct": -0.0249
+    }
+   },
+   "energy": {
+    "total_energy_initial": 33.44288718,
+    "max_rel_change_total_energy": 0.0219242,
+    "field_energy_peak": 16.69820177,
+    "note": "cold plasma, so total energy is only the seeded perturbation energy"
+   },
+   "runtime_s": 11.4
+  },
+  "wc_2.0": {
+   "B0z_equals_omega_c": 2.0,
+   "modes": {
+    "(1,0)": {
+     "k_lambda_unit": 0.09817,
+     "k_dx": 0.0982,
+     "angle_deg": 0.0,
+     "omega_fit": 2.233901,
+     "omega_fit_err": 1e-07,
+     "omega_fft_peak": 2.233901,
+     "omega_theory_continuum": 2.236068,
+     "rel_error_vs_continuum_pct": -0.0969,
+     "omega_theory_grid_and_leapfrog": 2.236695,
+     "rel_error_vs_grid_theory_pct": -0.1249
+    },
+    "(1,1)": {
+     "k_lambda_unit": 0.13884,
+     "k_dx": 0.1388,
+     "angle_deg": 45.0,
+     "omega_fit": 2.233499,
+     "omega_fit_err": 1.5e-06,
+     "omega_fft_peak": 2.233499,
+     "omega_theory_continuum": 2.236068,
+     "rel_error_vs_continuum_pct": -0.1149,
+     "omega_theory_grid_and_leapfrog": 2.236336,
+     "rel_error_vs_grid_theory_pct": -0.1269
+    },
+    "(2,3)": {
+     "k_lambda_unit": 0.35397,
+     "k_dx": 0.354,
+     "angle_deg": 56.31,
+     "omega_fit": 2.228444,
+     "omega_fit_err": 2.23e-05,
+     "omega_fft_peak": 2.228438,
+     "omega_theory_continuum": 2.236068,
+     "rel_error_vs_continuum_pct": -0.341,
+     "omega_theory_grid_and_leapfrog": 2.23128,
+     "rel_error_vs_grid_theory_pct": -0.1271
+    }
+   },
+   "energy": {
+    "total_energy_initial": 83.73517711,
+    "max_rel_change_total_energy": 0.0150795,
+    "field_energy_peak": 16.77952378,
+    "note": "cold plasma, so total energy is only the seeded perturbation energy"
+   },
+   "runtime_s": 11.0
+  },
+  "setup": "same quiet cold plasma, B0 along z, k in the x-y plane so k is perpendicular to B; theory omega_UH = sqrt(omega_p^2 + omega_c^2)"
+ },
+ "study_diocotron": {
+  "setup": "electron strip |y - Ly/2| < a, a = 8.0, uniform density n_s = 1 inside, box 512 x 256 (512 x 256 cells, dx = 1), B0 along z, quiet lattice 16 particles per cell, edge rippled with modes m = 1..8 at eta = 0.001 a each, random phases, neutralizing uniform background (k = 0 dropped)",
+  "theory": "gamma(k) from the two-interface (Rayleigh vorticity strip) model; 'periodic' includes the y-periodic box and the uniform background, 'infinite' is exp(-4ka) - (1-2ka)^2 over 4",
+  "fit_windows_t_omegaD": [
+   [
+    4.0,
+    16.0
+   ],
+   [
+    6.0,
+    20.0
+   ]
+  ],
+  "gc": {
+   "modes": {
+    "1": {
+     "k_a": 0.0982,
+     "gamma_theory_periodic": 0.05861,
+     "gamma_theory_infinite": 0.0857,
+     "gamma_fit": 0.05919,
+     "gamma_fit_stat_err": 0.0011,
+     "gamma_fit_window2": 0.08919,
+     "rel_error_vs_periodic_theory_pct": 1.0,
+     "gamma_two_root_fit": 0.14839,
+     "gamma_two_root_fit_stat_err": 0.001635,
+     "two_root_fit_t_end_omegaD": 14.85,
+     "two_root_rel_error_pct": 153.19
+    },
+    "2": {
+     "k_a": 0.1963,
+     "gamma_theory_periodic": 0.11983,
+     "gamma_theory_infinite": 0.14758,
+     "gamma_fit": 0.11495,
+     "gamma_fit_stat_err": 0.000657,
+     "gamma_fit_window2": 0.13599,
+     "rel_error_vs_periodic_theory_pct": -4.07,
+     "gamma_two_root_fit": 0.13808,
+     "gamma_two_root_fit_stat_err": 0.000377,
+     "two_root_fit_t_end_omegaD": 14.85,
+     "two_root_rel_error_pct": 15.24
+    },
+    "3": {
+     "k_a": 0.2945,
+     "gamma_theory_periodic": 0.16389,
+     "gamma_theory_infinite": 0.1864,
+     "gamma_fit": 0.1519,
+     "gamma_fit_stat_err": 0.000276,
+     "gamma_fit_window2": 0.15834,
+     "rel_error_vs_periodic_theory_pct": -7.31,
+     "gamma_two_root_fit": 0.16204,
+     "gamma_two_root_fit_stat_err": 0.00028,
+     "two_root_fit_t_end_omegaD": 14.85,
+     "two_root_rel_error_pct": -1.13
+    },
+    "4": {
+     "k_a": 0.3927,
+     "gamma_theory_periodic": 0.18598,
+     "gamma_theory_infinite": 0.20114,
+     "gamma_fit": 0.17986,
+     "gamma_fit_stat_err": 0.000248,
+     "gamma_fit_window2": 0.18176,
+     "rel_error_vs_periodic_theory_pct": -3.29,
+     "gamma_two_root_fit": 0.18786,
+     "gamma_two_root_fit_stat_err": 0.000277,
+     "two_root_fit_t_end_omegaD": 14.85,
+     "two_root_rel_error_pct": 1.01
+    },
+    "5": {
+     "k_a": 0.4909,
+     "gamma_theory_periodic": 0.18305,
+     "gamma_theory_infinite": 0.18711,
+     "gamma_fit": 0.17856,
+     "gamma_fit_stat_err": 8.2e-05,
+     "gamma_fit_window2": 0.17926,
+     "rel_error_vs_periodic_theory_pct": -2.45,
+     "gamma_two_root_fit": 0.17958,
+     "gamma_two_root_fit_stat_err": 0.000169,
+     "two_root_fit_t_end_omegaD": 14.85,
+     "two_root_rel_error_pct": -1.9
+    },
+    "6": {
+     "k_a": 0.589,
+     "gamma_theory_periodic": 0.1448,
+     "gamma_theory_infinite": 0.12556,
+     "gamma_fit": 0.15032,
+     "gamma_fit_stat_err": 0.000163,
+     "gamma_fit_window2": 0.14608,
+     "rel_error_vs_periodic_theory_pct": 3.82,
+     "gamma_two_root_fit": 0.14364,
+     "gamma_two_root_fit_stat_err": 0.000135,
+     "two_root_fit_t_end_omegaD": 14.85,
+     "two_root_rel_error_pct": -0.8
+    },
+    "7": {
+     "k_a": 0.6872,
+     "gamma_theory_periodic": 0.0,
+     "gamma_theory_infinite": 0.0,
+     "gamma_fit": 0.07724,
+     "gamma_fit_stat_err": 0.000746,
+     "gamma_fit_window2": 0.06656,
+     "gamma_two_root_fit": 0.00305,
+     "gamma_two_root_fit_stat_err": 0.011651,
+     "two_root_fit_t_end_omegaD": 14.85
+    },
+    "8": {
+     "k_a": 0.7854,
+     "gamma_theory_periodic": 0.0,
+     "gamma_theory_infinite": 0.0,
+     "gamma_fit": -0.01657,
+     "gamma_fit_stat_err": 0.001372,
+     "gamma_fit_window2": 0.01916,
+     "gamma_two_root_fit": 0.00489,
+     "gamma_two_root_fit_stat_err": 0.984039,
+     "two_root_fit_t_end_omegaD": 14.85
+    }
+   },
+   "omega_c": 1.0,
+   "omega_D": 1.0,
+   "dt_times_omegaD": 0.05,
+   "particles": 131072,
+   "runtime_s": 42.7,
+   "t_end_omegaD": 70.0,
+   "max_rel_change_field_energy": 0.0003167,
+   "energy_note": "in the guiding-center model the electrostatic energy is the conserved quantity",
+   "fastest_mode_measured": 4,
+   "fastest_mode_first_peak_t_omegaD": 44.6,
+   "fastest_mode_first_peak_amp_over_a": 0.836,
+   "amp_growth_factor_fastest_mode": 835.9
+  },
+  "pic": {
+   "modes": {
+    "1": {
+     "k_a": 0.0982,
+     "gamma_theory_periodic": 0.05861,
+     "gamma_theory_infinite": 0.0857,
+     "gamma_fit": 0.05987,
+     "gamma_fit_stat_err": 0.000693,
+     "gamma_fit_window2": 0.09221,
+     "rel_error_vs_periodic_theory_pct": 2.15,
+     "gamma_two_root_fit": 0.14047,
+     "gamma_two_root_fit_stat_err": 0.000956,
+     "two_root_fit_t_end_omegaD": 14.54,
+     "two_root_rel_error_pct": 139.67
+    },
+    "2": {
+     "k_a": 0.1963,
+     "gamma_theory_periodic": 0.11983,
+     "gamma_theory_infinite": 0.14758,
+     "gamma_fit": 0.11778,
+     "gamma_fit_stat_err": 0.000487,
+     "gamma_fit_window2": 0.14012,
+     "rel_error_vs_periodic_theory_pct": -1.71,
+     "gamma_two_root_fit": 0.14061,
+     "gamma_two_root_fit_stat_err": 0.000263,
+     "two_root_fit_t_end_omegaD": 14.54,
+     "two_root_rel_error_pct": 17.34
+    },
+    "3": {
+     "k_a": 0.2945,
+     "gamma_theory_periodic": 0.16389,
+     "gamma_theory_infinite": 0.1864,
+     "gamma_fit": 0.15302,
+     "gamma_fit_stat_err": 0.000175,
+     "gamma_fit_window2": 0.15985,
+     "rel_error_vs_periodic_theory_pct": -6.63,
+     "gamma_two_root_fit": 0.16273,
+     "gamma_two_root_fit_stat_err": 0.000205,
+     "two_root_fit_t_end_omegaD": 14.54,
+     "two_root_rel_error_pct": -0.71
+    },
+    "4": {
+     "k_a": 0.3927,
+     "gamma_theory_periodic": 0.18598,
+     "gamma_theory_infinite": 0.20114,
+     "gamma_fit": 0.18199,
+     "gamma_fit_stat_err": 0.000151,
+     "gamma_fit_window2": 0.18432,
+     "rel_error_vs_periodic_theory_pct": -2.14,
+     "gamma_two_root_fit": 0.19004,
+     "gamma_two_root_fit_stat_err": 0.00019,
+     "two_root_fit_t_end_omegaD": 14.54,
+     "two_root_rel_error_pct": 2.18
+    },
+    "5": {
+     "k_a": 0.4909,
+     "gamma_theory_periodic": 0.18305,
+     "gamma_theory_infinite": 0.18711,
+     "gamma_fit": 0.1827,
+     "gamma_fit_stat_err": 5.5e-05,
+     "gamma_fit_window2": 0.18416,
+     "rel_error_vs_periodic_theory_pct": -0.19,
+     "gamma_two_root_fit": 0.18392,
+     "gamma_two_root_fit_stat_err": 0.000113,
+     "two_root_fit_t_end_omegaD": 14.54,
+     "two_root_rel_error_pct": 0.47
+    },
+    "6": {
+     "k_a": 0.589,
+     "gamma_theory_periodic": 0.1448,
+     "gamma_theory_infinite": 0.12556,
+     "gamma_fit": 0.15725,
+     "gamma_fit_stat_err": 9.3e-05,
+     "gamma_fit_window2": 0.15421,
+     "rel_error_vs_periodic_theory_pct": 8.6,
+     "gamma_two_root_fit": 0.15201,
+     "gamma_two_root_fit_stat_err": 9.1e-05,
+     "two_root_fit_t_end_omegaD": 14.54,
+     "two_root_rel_error_pct": 4.98
+    },
+    "7": {
+     "k_a": 0.6872,
+     "gamma_theory_periodic": 0.0,
+     "gamma_theory_infinite": 0.0,
+     "gamma_fit": 0.08974,
+     "gamma_fit_stat_err": 0.000396,
+     "gamma_fit_window2": 0.07911,
+     "gamma_two_root_fit": -0.00266,
+     "gamma_two_root_fit_stat_err": 0.000901,
+     "two_root_fit_t_end_omegaD": 14.54
+    },
+    "8": {
+     "k_a": 0.7854,
+     "gamma_theory_periodic": 0.0,
+     "gamma_theory_infinite": 0.0,
+     "gamma_fit": -0.01089,
+     "gamma_fit_stat_err": 0.000773,
+     "gamma_fit_window2": 0.0114,
+     "gamma_two_root_fit": 0.00512,
+     "gamma_two_root_fit_stat_err": 0.465067,
+     "two_root_fit_t_end_omegaD": 14.54
+    }
+   },
+   "omega_c": 5.0,
+   "omega_D": 0.2,
+   "dt_times_omegaD": 0.02,
+   "particles": 131072,
+   "runtime_s": 59.3,
+   "t_end_omegaD": 60.0,
+   "max_rel_change_total_energy": 0.0003286,
+   "kinetic_energy_start_end": [
+    3034.96,
+    8033.88
+   ],
+   "fastest_mode_measured": 5,
+   "fastest_mode_first_peak_t_omegaD": 48.1,
+   "fastest_mode_first_peak_amp_over_a": 1.183,
+   "amp_growth_factor_fastest_mode": 1183.4
+  },
+  "gc_single_mode": {
+   "1": {
+    "k_a": 0.0982,
+    "gamma_theory_periodic": 0.05861,
+    "fit_t_end_omegaD": 62.75,
+    "amp_over_a_start": 0.001,
+    "amp_over_a_end_of_run": 0.05487,
+    "amp_over_a_max": 0.05487,
+    "t_end_omegaD": 80.0,
+    "gamma_two_root_fit": 0.05818,
+    "gamma_two_root_fit_stat_err": 8e-06,
+    "two_root_rel_error_pct": -0.73,
+    "runtime_s": 43.7
+   },
+   "2": {
+    "k_a": 0.1963,
+    "gamma_theory_periodic": 0.11983,
+    "fit_t_end_omegaD": 30.6,
+    "amp_over_a_start": 0.001,
+    "amp_over_a_end_of_run": 0.92898,
+    "amp_over_a_max": 1.12949,
+    "t_end_omegaD": 80.0,
+    "gamma_two_root_fit": 0.11895,
+    "gamma_two_root_fit_stat_err": 2.5e-05,
+    "two_root_rel_error_pct": -0.73,
+    "runtime_s": 42.1
+   },
+   "7": {
+    "k_a": 0.6872,
+    "gamma_theory_periodic": 0.0,
+    "fit_t_end_omegaD": 71.1,
+    "amp_over_a_start": 0.001,
+    "amp_over_a_end_of_run": 0.03224,
+    "amp_over_a_max": 0.03224,
+    "t_end_omegaD": 80.0,
+    "slope_ln_amp_t15_to_50": -0.00382,
+    "amp_over_a_min_t10_to_50": 0.00268,
+    "amp_over_a_max_t10_to_50": 0.00441,
+    "max_other_mode_amp_over_a_at_t50": 0.000193,
+    "runtime_s": 42.2
+   }
+  },
+  "theory_periodic_peak_ka": 0.4325,
+  "theory_periodic_peak_gamma": 0.18811,
+  "theory_periodic_cutoff_ka": 0.6723,
+  "infinite_over_periodic_theory_m1": 1.4622,
+  "infinite_over_periodic_theory_m6": 0.8671,
+  "gc_fine_resolution": {
+   "grid": "1024 x 512, dx = 0.5, dt omega_D = 0.025",
+   "particles": 524288,
+   "runtime_s": 211.9,
+   "modes": {
+    "3": {
+     "gamma_two_root_fit": 0.16314,
+     "two_root_rel_error_pct": -0.45,
+     "coarse_two_root_fit": 0.16204
+    },
+    "4": {
+     "gamma_two_root_fit": 0.18516,
+     "two_root_rel_error_pct": -0.44,
+     "coarse_two_root_fit": 0.18786
+    },
+    "5": {
+     "gamma_two_root_fit": 0.18311,
+     "two_root_rel_error_pct": 0.03,
+     "coarse_two_root_fit": 0.17958
+    },
+    "6": {
+     "gamma_two_root_fit": 0.14395,
+     "two_root_rel_error_pct": -0.58,
+     "coarse_two_root_fit": 0.14364
+    }
+   }
+  },
+  "summary": {
+   "unstable_modes_theory": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "gc_mean_abs_err_pct": 3.66,
+   "pic_mean_abs_err_pct": 3.57,
+   "gc_max_abs_err_pct": 7.31,
+   "pic_max_abs_err_pct": 8.6,
+   "pic_vs_gc_mean_abs_diff_pct": 2.08,
+   "gc_two_root_mean_abs_err_pct_m3to6": 1.21,
+   "gc_two_root_max_abs_err_pct_m3to6": 1.9,
+   "pic_two_root_mean_abs_err_pct_m3to6": 2.08,
+   "pic_two_root_max_abs_err_pct_m3to6": 4.98
+  }
+ },
+ "addendum": {
+  "diocotron_field_scan": {
+   "wc5_dt0.1_original": {
+    "omega_c": 5.0,
+    "dt": 0.1,
+    "omega_c_dt": 0.5,
+    "omegap_over_omegac_sq": 0.04,
+    "modes": {
+     "3": {
+      "gamma_two_root_fit": 0.16273,
+      "two_root_rel_error_pct": -0.71,
+      "diff_vs_guiding_center_pct": 0.43
+     },
+     "4": {
+      "gamma_two_root_fit": 0.19004,
+      "two_root_rel_error_pct": 2.18,
+      "diff_vs_guiding_center_pct": 1.16
+     },
+     "5": {
+      "gamma_two_root_fit": 0.18392,
+      "two_root_rel_error_pct": 0.47,
+      "diff_vs_guiding_center_pct": 2.42
+     },
+     "6": {
+      "gamma_two_root_fit": 0.15201,
+      "two_root_rel_error_pct": 4.98,
+      "diff_vs_guiding_center_pct": 5.83
+     }
+    }
+   },
+   "wc5_dt0.05": {
+    "omega_c": 5.0,
+    "dt": 0.05,
+    "omega_c_dt": 0.25,
+    "omegap_over_omegac_sq": 0.04,
+    "dt_times_omegaD": 0.01,
+    "fit_t_end_omegaD": 14.54,
+    "t_end_omegaD": 22.0,
+    "runtime_s": 39.6,
+    "max_rel_change_total_energy": 1.71e-05,
+    "modes": {
+     "3": {
+      "gamma_two_root_fit": 0.16271,
+      "gamma_two_root_fit_stat_err": 0.000145,
+      "two_root_rel_error_pct": -0.72,
+      "diff_vs_guiding_center_pct": 0.41
+     },
+     "4": {
+      "gamma_two_root_fit": 0.19003,
+      "gamma_two_root_fit_stat_err": 0.000135,
+      "two_root_rel_error_pct": 2.18,
+      "diff_vs_guiding_center_pct": 1.15
+     },
+     "5": {
+      "gamma_two_root_fit": 0.18391,
+      "gamma_two_root_fit_stat_err": 8e-05,
+      "two_root_rel_error_pct": 0.47,
+      "diff_vs_guiding_center_pct": 2.41
+     },
+     "6": {
+      "gamma_two_root_fit": 0.15201,
+      "gamma_two_root_fit_stat_err": 6.4e-05,
+      "two_root_rel_error_pct": 4.98,
+      "diff_vs_guiding_center_pct": 5.83
+     }
+    }
+   },
+   "wc10_dt0.05": {
+    "omega_c": 10.0,
+    "dt": 0.05,
+    "omega_c_dt": 0.5,
+    "omegap_over_omegac_sq": 0.01,
+    "dt_times_omegaD": 0.005,
+    "fit_t_end_omegaD": 14.76,
+    "t_end_omegaD": 22.0,
+    "runtime_s": 79.2,
+    "max_rel_change_total_energy": 1.69e-05,
+    "modes": {
+     "3": {
+      "gamma_two_root_fit": 0.16223,
+      "gamma_two_root_fit_stat_err": 9.2e-05,
+      "two_root_rel_error_pct": -1.01,
+      "diff_vs_guiding_center_pct": 0.12
+     },
+     "4": {
+      "gamma_two_root_fit": 0.18843,
+      "gamma_two_root_fit_stat_err": 8.9e-05,
+      "two_root_rel_error_pct": 1.32,
+      "diff_vs_guiding_center_pct": 0.3
+     },
+     "5": {
+      "gamma_two_root_fit": 0.18074,
+      "gamma_two_root_fit_stat_err": 5.3e-05,
+      "two_root_rel_error_pct": -1.26,
+      "diff_vs_guiding_center_pct": 0.64
+     },
+     "6": {
+      "gamma_two_root_fit": 0.14587,
+      "gamma_two_root_fit_stat_err": 4.3e-05,
+      "two_root_rel_error_pct": 0.74,
+      "diff_vs_guiding_center_pct": 1.55
+     }
+    }
+   },
+   "wc20_dt0.025": {
+    "omega_c": 20.0,
+    "dt": 0.025,
+    "omega_c_dt": 0.5,
+    "omegap_over_omegac_sq": 0.0025,
+    "dt_times_omegaD": 0.00125,
+    "fit_t_end_omegaD": 14.81,
+    "t_end_omegaD": 22.0,
+    "runtime_s": 305.7,
+    "max_rel_change_total_energy": 1.68e-05,
+    "modes": {
+     "3": {
+      "gamma_two_root_fit": 0.16208,
+      "gamma_two_root_fit_stat_err": 4.4e-05,
+      "two_root_rel_error_pct": -1.1,
+      "diff_vs_guiding_center_pct": 0.02
+     },
+     "4": {
+      "gamma_two_root_fit": 0.18801,
+      "gamma_two_root_fit_stat_err": 4.4e-05,
+      "two_root_rel_error_pct": 1.09,
+      "diff_vs_guiding_center_pct": 0.08
+     },
+     "5": {
+      "gamma_two_root_fit": 0.17989,
+      "gamma_two_root_fit_stat_err": 2.7e-05,
+      "two_root_rel_error_pct": -1.73,
+      "diff_vs_guiding_center_pct": 0.17
+     },
+     "6": {
+      "gamma_two_root_fit": 0.14427,
+      "gamma_two_root_fit_stat_err": 2.1e-05,
+      "two_root_rel_error_pct": -0.37,
+      "diff_vs_guiding_center_pct": 0.44
+     }
+    }
+   }
+  },
+  "upper_hybrid_dt_half": {
+   "wc_0.5_dt_0.025": {
+    "omega_c": 0.5,
+    "dt": 0.025,
+    "max_rel_change_total_energy": 0.0159174,
+    "max_rel_change_total_energy_dt0.05": 0.0152525,
+    "end_rel_change_total_energy": 0.0159174,
+    "omega_fit": {
+     "(1,0)": 1.116967,
+     "(1,1)": 1.116202,
+     "(2,3)": 1.106147
+    },
+    "rel_error_vs_continuum_pct": {
+     "(1,0)": -0.0954,
+     "(1,1)": -0.1638,
+     "(2,3)": -1.0632
+    },
+    "rel_error_vs_grid_theory_pct": {
+     "(1,0)": -0.0024,
+     "(1,1)": -0.0066,
+     "(2,3)": 0.0014
+    },
+    "runtime_s": 22.4,
+    "end_rel_change_total_energy_dt0.05": 0.0150081
+   },
+   "wc_1.0_dt_0.025": {
+    "omega_c": 1.0,
+    "dt": 0.025,
+    "max_rel_change_total_energy": 0.0220001,
+    "max_rel_change_total_energy_dt0.05": 0.0219242,
+    "end_rel_change_total_energy": 0.0219636,
+    "omega_fit": {
+     "(1,0)": 1.413319,
+     "(1,1)": 1.412697,
+     "(2,3)": 1.404852
+    },
+    "rel_error_vs_continuum_pct": {
+     "(1,0)": -0.0633,
+     "(1,1)": -0.1072,
+     "(2,3)": -0.662
+    },
+    "rel_error_vs_grid_theory_pct": {
+     "(1,0)": -0.0083,
+     "(1,1)": -0.0122,
+     "(2,3)": -0.0011
+    },
+    "runtime_s": 21.8,
+    "end_rel_change_total_energy_dt0.05": 0.0219242
+   },
+   "wc_2.0_dt_0.025": {
+    "omega_c": 2.0,
+    "dt": 0.025,
+    "max_rel_change_total_energy": 0.0151548,
+    "max_rel_change_total_energy_dt0.05": 0.0150795,
+    "end_rel_change_total_energy": 0.0151548,
+    "omega_fit": {
+     "(1,0)": 2.235121,
+     "(1,1)": 2.234721,
+     "(2,3)": 2.229689
+    },
+    "rel_error_vs_continuum_pct": {
+     "(1,0)": -0.0424,
+     "(1,1)": -0.0602,
+     "(2,3)": -0.2853
+    },
+    "rel_error_vs_grid_theory_pct": {
+     "(1,0)": -0.0313,
+     "(1,1)": -0.0332,
+     "(2,3)": -0.0324
+    },
+    "runtime_s": 22.5,
+    "end_rel_change_total_energy_dt0.05": 0.0150586
+   }
+  },
+  "upper_hybrid_drift_probe_wc1": {
+   "ppc64": {
+    "settings": {
+     "pside": 8
+    },
+    "max_rel_change_total_energy": 0.0112867,
+    "end_rel_change_total_energy": 0.0112867,
+    "runtime_s": 59.8
+   },
+   "dx0.5": {
+    "settings": {
+     "nx": 128
+    },
+    "max_rel_change_total_energy": 0.0038484,
+    "end_rel_change_total_energy": 0.0038484,
+    "runtime_s": 62.0
+   },
+   "eps0.005": {
+    "settings": {
+     "eps": 0.005
+    },
+    "max_rel_change_total_energy": 0.0142492,
+    "end_rel_change_total_energy": 0.0142492,
+    "runtime_s": 11.2
+   }
+  },
+  "note": "fit method identical to study_diocotron two-root fit; runs stop at t omega_D = 22"
+ }
+}

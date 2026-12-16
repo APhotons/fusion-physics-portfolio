@@ -1,0 +1,26 @@
+{
+ "ppc64": {
+  "settings": {
+   "pside": 8
+  },
+  "max_rel_change_total_energy": 0.0112867,
+  "end_rel_change_total_energy": 0.0112867,
+  "runtime_s": 59.8
+ },
+ "dx0.5": {
+  "settings": {
+   "nx": 128
+  },
+  "max_rel_change_total_energy": 0.0038484,
+  "end_rel_change_total_energy": 0.0038484,
+  "runtime_s": 62.0
+ },
+ "eps0.005": {
+  "settings": {
+   "eps": 0.005
+  },
+  "max_rel_change_total_energy": 0.0142492,
+  "end_rel_change_total_energy": 0.0142492,
+  "runtime_s": 11.2
+ }
+}

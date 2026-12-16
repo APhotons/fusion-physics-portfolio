@@ -1,0 +1,149 @@
+{
+ "wc_0.5_dt_0.025": {
+  "B0z_equals_omega_c": 0.5,
+  "modes": {
+   "(1,0)": {
+    "k_lambda_unit": 0.09817,
+    "k_dx": 0.0982,
+    "angle_deg": 0.0,
+    "omega_fit": 1.116967,
+    "omega_fit_err": 1e-07,
+    "omega_fft_peak": 1.116965,
+    "omega_theory_continuum": 1.118034,
+    "rel_error_vs_continuum_pct": -0.0954,
+    "omega_theory_grid_and_leapfrog": 1.116993,
+    "rel_error_vs_grid_theory_pct": -0.0024
+   },
+   "(1,1)": {
+    "k_lambda_unit": 0.13884,
+    "k_dx": 0.1388,
+    "angle_deg": 45.0,
+    "omega_fit": 1.116202,
+    "omega_fit_err": 8e-07,
+    "omega_fft_peak": 1.116202,
+    "omega_theory_continuum": 1.118034,
+    "rel_error_vs_continuum_pct": -0.1638,
+    "omega_theory_grid_and_leapfrog": 1.116276,
+    "rel_error_vs_grid_theory_pct": -0.0066
+   },
+   "(2,3)": {
+    "k_lambda_unit": 0.35397,
+    "k_dx": 0.354,
+    "angle_deg": 56.31,
+    "omega_fit": 1.106147,
+    "omega_fit_err": 1.6e-05,
+    "omega_fft_peak": 1.106153,
+    "omega_theory_continuum": 1.118034,
+    "rel_error_vs_continuum_pct": -1.0632,
+    "omega_theory_grid_and_leapfrog": 1.106131,
+    "rel_error_vs_grid_theory_pct": 0.0014
+   }
+  },
+  "energy": {
+   "total_energy_initial": 20.86005757,
+   "max_rel_change_total_energy": 0.0159174,
+   "field_energy_peak": 16.67390554,
+   "note": "cold plasma, so total energy is only the seeded perturbation energy"
+  },
+  "runtime_s": 22.4,
+  "dt": 0.025
+ },
+ "wc_1.0_dt_0.025": {
+  "B0z_equals_omega_c": 1.0,
+  "modes": {
+   "(1,0)": {
+    "k_lambda_unit": 0.09817,
+    "k_dx": 0.0982,
+    "angle_deg": 0.0,
+    "omega_fit": 1.413319,
+    "omega_fit_err": 1e-07,
+    "omega_fft_peak": 1.413318,
+    "omega_theory_continuum": 1.414214,
+    "rel_error_vs_continuum_pct": -0.0633,
+    "omega_theory_grid_and_leapfrog": 1.413436,
+    "rel_error_vs_grid_theory_pct": -0.0083
+   },
+   "(1,1)": {
+    "k_lambda_unit": 0.13884,
+    "k_dx": 0.1388,
+    "angle_deg": 45.0,
+    "omega_fit": 1.412697,
+    "omega_fit_err": 1.4e-06,
+    "omega_fft_peak": 1.412696,
+    "omega_theory_continuum": 1.414214,
+    "rel_error_vs_continuum_pct": -0.1072,
+    "omega_theory_grid_and_leapfrog": 1.412869,
+    "rel_error_vs_grid_theory_pct": -0.0122
+   },
+   "(2,3)": {
+    "k_lambda_unit": 0.35397,
+    "k_dx": 0.354,
+    "angle_deg": 56.31,
+    "omega_fit": 1.404852,
+    "omega_fit_err": 2.23e-05,
+    "omega_fft_peak": 1.404858,
+    "omega_theory_continuum": 1.414214,
+    "rel_error_vs_continuum_pct": -0.662,
+    "omega_theory_grid_and_leapfrog": 1.404867,
+    "rel_error_vs_grid_theory_pct": -0.0011
+   }
+  },
+  "energy": {
+   "total_energy_initial": 33.42728566,
+   "max_rel_change_total_energy": 0.0220001,
+   "field_energy_peak": 16.68603645,
+   "note": "cold plasma, so total energy is only the seeded perturbation energy"
+  },
+  "runtime_s": 21.8,
+  "dt": 0.025
+ },
+ "wc_2.0_dt_0.025": {
+  "B0z_equals_omega_c": 2.0,
+  "modes": {
+   "(1,0)": {
+    "k_lambda_unit": 0.09817,
+    "k_dx": 0.0982,
+    "angle_deg": 0.0,
+    "omega_fit": 2.235121,
+    "omega_fit_err": 0.0,
+    "omega_fft_peak": 2.23512,
+    "omega_theory_continuum": 2.236068,
+    "rel_error_vs_continuum_pct": -0.0424,
+    "omega_theory_grid_and_leapfrog": 2.235821,
+    "rel_error_vs_grid_theory_pct": -0.0313
+   },
+   "(1,1)": {
+    "k_lambda_unit": 0.13884,
+    "k_dx": 0.1388,
+    "angle_deg": 45.0,
+    "omega_fit": 2.234721,
+    "omega_fit_err": 9e-07,
+    "omega_fft_peak": 2.23472,
+    "omega_theory_continuum": 2.236068,
+    "rel_error_vs_continuum_pct": -0.0602,
+    "omega_theory_grid_and_leapfrog": 2.235462,
+    "rel_error_vs_grid_theory_pct": -0.0332
+   },
+   "(2,3)": {
+    "k_lambda_unit": 0.35397,
+    "k_dx": 0.354,
+    "angle_deg": 56.31,
+    "omega_fit": 2.229689,
+    "omega_fit_err": 1.66e-05,
+    "omega_fft_peak": 2.229682,
+    "omega_theory_continuum": 2.236068,
+    "rel_error_vs_continuum_pct": -0.2853,
+    "omega_theory_grid_and_leapfrog": 2.230412,
+    "rel_error_vs_grid_theory_pct": -0.0324
+   }
+  },
+  "energy": {
+   "total_energy_initial": 83.69619458,
+   "max_rel_change_total_energy": 0.0151548,
+   "field_energy_peak": 16.71887114,
+   "note": "cold plasma, so total energy is only the seeded perturbation energy"
+  },
+  "runtime_s": 22.5,
+  "dt": 0.025
+ }
+}

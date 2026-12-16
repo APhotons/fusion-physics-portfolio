@@ -1,0 +1,48 @@
+{
+ "machine": "sparc",
+ "tag": "main",
+ "n_confined_at_0": 259,
+ "n_trapped": 92,
+ "by_delta": {
+  "0.001": {
+   "n_trapped_gwb_stochastic": 5,
+   "n_trapped_not_stochastic": 87,
+   "lost_among_stochastic": 0,
+   "lost_among_trapped_not_stochastic": 0,
+   "lost_among_passing": 0,
+   "n_ripple_lost": 0
+  },
+  "0.003": {
+   "n_trapped_gwb_stochastic": 10,
+   "n_trapped_not_stochastic": 82,
+   "lost_among_stochastic": 1,
+   "lost_among_trapped_not_stochastic": 0,
+   "lost_among_passing": 0,
+   "n_ripple_lost": 1
+  },
+  "0.005": {
+   "n_trapped_gwb_stochastic": 17,
+   "n_trapped_not_stochastic": 75,
+   "lost_among_stochastic": 5,
+   "lost_among_trapped_not_stochastic": 1,
+   "lost_among_passing": 0,
+   "n_ripple_lost": 6
+  },
+  "0.01": {
+   "n_trapped_gwb_stochastic": 25,
+   "n_trapped_not_stochastic": 67,
+   "lost_among_stochastic": 6,
+   "lost_among_trapped_not_stochastic": 1,
+   "lost_among_passing": 0,
+   "n_ripple_lost": 7
+  },
+  "0.02": {
+   "n_trapped_gwb_stochastic": 31,
+   "n_trapped_not_stochastic": 61,
+   "lost_among_stochastic": 10,
+   "lost_among_trapped_not_stochastic": 2,
+   "lost_among_passing": 1,
+   "n_ripple_lost": 13
+  }
+ }
+}

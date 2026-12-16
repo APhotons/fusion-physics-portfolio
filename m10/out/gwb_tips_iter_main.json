@@ -1,0 +1,32 @@
+{
+ "machine": "iter",
+ "tag": "main",
+ "n_confined_at_0": 218,
+ "n_trapped": 94,
+ "by_delta": {
+  "0.005": {
+   "n_trapped_gwb_stochastic": 8,
+   "n_trapped_not_stochastic": 86,
+   "lost_among_stochastic": 1,
+   "lost_among_trapped_not_stochastic": 0,
+   "lost_among_passing": 0,
+   "n_ripple_lost": 1
+  },
+  "0.01": {
+   "n_trapped_gwb_stochastic": 9,
+   "n_trapped_not_stochastic": 85,
+   "lost_among_stochastic": 2,
+   "lost_among_trapped_not_stochastic": 1,
+   "lost_among_passing": 0,
+   "n_ripple_lost": 3
+  },
+  "0.02": {
+   "n_trapped_gwb_stochastic": 14,
+   "n_trapped_not_stochastic": 80,
+   "lost_among_stochastic": 3,
+   "lost_among_trapped_not_stochastic": 3,
+   "lost_among_passing": 0,
+   "n_ripple_lost": 6
+  }
+ }
+}

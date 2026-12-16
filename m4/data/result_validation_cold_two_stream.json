@@ -1,0 +1,159 @@
+{
+ "main": {
+  "shape_correction": 0,
+  "dt": 0.05,
+  "gamma": 0.35325907815058,
+  "rel_err_pct": -0.08324412960653005,
+  "fit_window": [
+   17.95,
+   46.75
+  ],
+  "efolds": 10.165767512103958,
+  "slope_stderr": 9.068788649791833e-06,
+  "energy_drift_linear_phase": 1.4439799114453703e-07,
+  "energy_drift_full_run": 0.0017548797192955543,
+  "momentum_max": 1.7086996220097427e-15,
+  "runtime_s": 13.956029653549194
+ },
+ "shapecorr": {
+  "shape_correction": 2,
+  "dt": 0.05,
+  "gamma": 0.3535436980008425,
+  "rel_err_pct": -0.0027414791341606737,
+  "fit_window": [
+   17.95,
+   46.7
+  ],
+  "efolds": 10.156247302225943,
+  "slope_stderr": 9.059219919889363e-06,
+  "energy_drift_linear_phase": 8.813728941163287e-07,
+  "energy_drift_full_run": 0.0077958320787104895,
+  "momentum_max": 1.7086996220097427e-15,
+  "runtime_s": 12.560405015945435
+ },
+ "shapecorr_dt0.1": {
+  "shape_correction": 2,
+  "dt": 0.1,
+  "gamma": 0.3536558501266524,
+  "rel_err_pct": 0.028979932339701087,
+  "fit_window": [
+   18.0,
+   46.7
+  ],
+  "efolds": 10.14152368692355,
+  "slope_stderr": 1.268879568937182e-05,
+  "energy_drift_linear_phase": 1.3274397516177988e-06,
+  "energy_drift_full_run": 0.008384526514315881,
+  "momentum_max": 1.1391330813398285e-15,
+  "runtime_s": 6.626657724380493
+ },
+ "gamma_vs_k": [
+  {
+   "k": 0.2,
+   "seed": 1e-06,
+   "gamma_sim": 0.15263108056673041,
+   "gamma_theory": 0.18562398728020796,
+   "rel_err_pct": -17.774053449069182,
+   "efolds": 3.5175515124265857,
+   "fit_window": [
+    39.650000000000006,
+    77.2
+   ]
+  },
+  {
+   "k": 0.3,
+   "seed": 1e-06,
+   "gamma_sim": 0.2561895678996251,
+   "gamma_theory": 0.2564056404024687,
+   "rel_err_pct": -0.08426979317008865,
+   "efolds": 4.621831746003153,
+   "fit_window": [
+    26.35,
+    44.35
+   ]
+  },
+  {
+   "k": 0.4,
+   "seed": 1e-06,
+   "gamma_sim": 0.308140273485443,
+   "gamma_theory": 0.30819384083247836,
+   "rel_err_pct": -0.017381056964238528,
+   "efolds": 5.055637384031944,
+   "fit_window": [
+    21.3,
+    37.75
+   ]
+  },
+  {
+   "k": 0.5,
+   "seed": 1e-06,
+   "gamma_sim": 0.3404247744966653,
+   "gamma_theory": 0.34062501931660655,
+   "rel_err_pct": -0.05878746674069513,
+   "efolds": 5.306470594282921,
+   "fit_window": [
+    19.05,
+    34.65
+   ]
+  },
+  {
+   "k": 0.6123724356957945,
+   "seed": 1e-06,
+   "gamma_sim": 0.35343411474462355,
+   "gamma_theory": 0.3535533905932738,
+   "rel_err_pct": -0.03373630456494636,
+   "efolds": 5.5595451924133314,
+   "fit_window": [
+    17.95,
+    33.7
+   ]
+  },
+  {
+   "k": 0.7,
+   "seed": 1e-06,
+   "gamma_sim": 0.3451743192337098,
+   "gamma_theory": 0.3450415201695901,
+   "rel_err_pct": 0.03848785040547753,
+   "efolds": 5.757229131854402,
+   "fit_window": [
+    18.05,
+    34.75
+   ]
+  },
+  {
+   "k": 0.8,
+   "seed": 1e-06,
+   "gamma_sim": 0.3113008931449416,
+   "gamma_theory": 0.311338541920685,
+   "rel_err_pct": -0.012092552213793795,
+   "efolds": 6.085506742824651,
+   "fit_window": [
+    19.5,
+    39.050000000000004
+   ]
+  },
+  {
+   "k": 0.9,
+   "seed": 1e-06,
+   "gamma_sim": 0.23991821204452438,
+   "gamma_theory": 0.23974868741608243,
+   "rel_err_pct": 0.07070930409214249,
+   "efolds": 6.390705741008595,
+   "fit_window": [
+    24.6,
+    51.2
+   ]
+  }
+ ],
+ "config": {
+  "N": 262144,
+  "Nx": 64,
+  "L": 10.260398641294913,
+  "k": 0.6123724356957945,
+  "seed_amplitude": 1e-08,
+  "T": 65.0,
+  "loading": "quiet (ordered, interleaved beams)",
+  "gamma_theory": 0.35355339059327373,
+  "convention": "two cold beams at +-v0, each with half the electrons; omega_p is the total plasma frequency so each beam has omega_b^2 = omega_p^2/2; gamma_max = omega_p/(2 sqrt 2) at k v0 = sqrt(3/8) omega_p; gamma measured from |E_k1|, i.e. field energy grows at 2 gamma"
+ }
+}

@@ -1,0 +1,21 @@
+E = 1.0 keV {'slope_half_crossings_nustar': [0.8348683936297127, 4.0147415941787985, 307.346650875415], 'min_slope': 0.4194518798726838, 'min_slope_at_nustar': 3.16}
+nu*=    0.01  D*/Dp= 0.0261 +- 0.0017  Dr/Dp= 0.0254  Db/Dp= 0.0230 Dps/Dp= 0.0019 slope= 0.88 spread=  nancm wall=167s
+nu*=  0.0316  D*/Dp= 0.0718 +- 0.0048  Dr/Dp= 0.0696  Db/Dp= 0.0726 Dps/Dp= 0.0061 slope= 0.93 spread=  nancm wall=78s
+nu*=     0.1  D*/Dp= 0.2201 +- 0.0141  Dr/Dp= 0.2137  Db/Dp= 0.2297 Dps/Dp= 0.0191 slope= 0.83 spread=  nancm wall=34s
+nu*=   0.316  D*/Dp= 0.4858 +- 0.0326  Dr/Dp= 0.5066  Db/Dp= 0.7257 Dps/Dp= 0.0605 slope= 0.61 spread=  nancm wall=10s
+nu*=       1  D*/Dp= 0.9033 +- 0.0599  Dr/Dp= 0.8992  Db/Dp= 2.2966 Dps/Dp= 0.1915 slope= 0.48 spread=  nancm wall=7s
+nu*=    3.16  D*/Dp= 1.4638 +- 0.0881  Dr/Dp= 1.3605  Db/Dp= 7.2572 Dps/Dp= 0.6051 slope= 0.42 spread=  nancm wall=4s
+nu*=      10  D*/Dp= 2.3729 +- 0.1368  Dr/Dp= 2.4511  Db/Dp=22.9657 Dps/Dp= 1.9148 slope= 0.81 spread=  nancm wall=7s
+nu*=    31.6  D*/Dp= 9.3765 +- 0.4373  Dr/Dp= 9.2077  Db/Dp=72.5717 Dps/Dp= 6.0507 slope= 1.06 spread=  nancm wall=14s
+nu*=     100  D*/Dp=26.9904 +- 0.7828  Dr/Dp=26.8553  Db/Dp=229.6572 Dps/Dp=19.1477 slope= 0.71 spread=  nancm wall=49s
+nu*=     316  D*/Dp=47.6985 +- 2.2884  Dr/Dp=47.1664  Db/Dp=725.7169 Dps/Dp=60.5066 slope= 0.49 spread=  nancm wall=334s
+E = 0.01 keV {'slope_half_crossings_nustar': [0.7075196597728564, 5.017232053768279], 'min_slope': 0.36651093050386807, 'min_slope_at_nustar': 3.16}
+nu*=  0.0316  D*/Dp= 0.0682 +- 0.0041  Dr/Dp= 0.0623  Db/Dp= 0.0726 Dps/Dp= 0.0061 slope= 0.93 spread= 0.45cm wall=47s
+nu*=     0.1  D*/Dp= 0.2001 +- 0.0134  Dr/Dp= 0.1931  Db/Dp= 0.2297 Dps/Dp= 0.0191 slope= 0.85 spread= 0.43cm wall=20s
+nu*=   0.316  D*/Dp= 0.4847 +- 0.0352  Dr/Dp= 0.4819  Db/Dp= 0.7257 Dps/Dp= 0.0605 slope= 0.64 spread= 0.40cm wall=4s
+nu*=       1  D*/Dp= 0.8814 +- 0.0542  Dr/Dp= 0.9229  Db/Dp= 2.2966 Dps/Dp= 0.1915 slope= 0.44 spread= 0.45cm wall=3s
+nu*=    3.16  D*/Dp= 1.3294 +- 0.0734  Dr/Dp= 1.2519  Db/Dp= 7.2572 Dps/Dp= 0.6051 slope= 0.37 spread= 0.53cm wall=2s
+nu*=      10  D*/Dp= 2.0498 +- 0.1173  Dr/Dp= 2.1165  Db/Dp=22.9657 Dps/Dp= 1.9148 slope= 0.70 spread= 0.65cm wall=2s
+nu*=    31.6  D*/Dp= 6.6436 +- 0.3222  Dr/Dp= 6.5188  Db/Dp=72.5717 Dps/Dp= 6.0507 slope= 0.96 spread= 1.05cm wall=5s
+nu*=     100  D*/Dp=18.8039 +- 0.7523  Dr/Dp=18.6816  Db/Dp=229.6572 Dps/Dp=19.1477 slope= 0.98 spread= 1.83cm wall=15s
+nu*=     316  D*/Dp=63.8522 +- 2.5066  Dr/Dp=63.7783  Db/Dp=725.7169 Dps/Dp=60.5066 slope= 1.06 spread= 5.85cm wall=197s

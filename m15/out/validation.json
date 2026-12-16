@@ -1,0 +1,36 @@
+{
+ "V1a_slab": {
+  "sigma_m2": 6.422527204176107e-21,
+  "I_code": 0.14561950908126056,
+  "I_exact": 0.14561950908125768,
+  "rel_err": 1.9761969838327786e-14
+ },
+ "V1b_chord_flat": {
+  "L_in_m": 12.51400000000418,
+  "I_code": 0.00032322866523580964,
+  "I_exact": 0.0003232286652355145,
+  "rel_err": 9.130474154517287e-13,
+  "ds_m": 0.001000000000000334,
+  "note": "trapezoid edges at the LCFS crossings differ from the cell count by at most n*sigma*ds per crossing"
+ },
+ "V2a_drag_ode": {
+  "tau_s_s": 2.0084535763025246,
+  "Ec_keV": 372.9882922032267,
+  "E0_over_Ec": 2.681049300751615,
+  "t_rk4_s": 1.1277677718573782,
+  "t_analytic_to_zero_s": 1.1277678769591042,
+  "rel_err_vs_to_zero": -9.319446681033128e-08,
+  "rel_err_vs_same_endpoint": -9.058844541165456e-08
+ },
+ "V2b_code_flat": {
+  "t_code_s": 1.112860848929659,
+  "t_analytic_to_1p5T_s": 1.11266802172775,
+  "rel_err_time": 0.0001733016480598426,
+  "dt_phys_s": 0.00021421768025594977,
+  "ion_frac_code": 0.43999570281218553,
+  "ion_frac_analytic": 0.4397426228473226,
+  "ion_frac_analytic_to_zero": 0.46947273301861625,
+  "closure": -3.3306690738754696e-16,
+  "status": 1
+ }
+}

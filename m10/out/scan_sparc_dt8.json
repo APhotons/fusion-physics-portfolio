@@ -1,0 +1,29 @@
+{
+ "machine": "sparc",
+ "N": 150,
+ "psiN_lo": 0.3,
+ "psiN_hi": 1.0,
+ "seed": 11,
+ "t_max_ms": 1.0,
+ "dt_ns": 8.0,
+ "Ncoil": 18,
+ "share_peaked": 0.36564897126931006,
+ "share_flat": 0.7508396519358909,
+ "runs": {
+  "0.02": {
+   "delta0": 0.02,
+   "wall_s": 38.71228098869324,
+   "n_lost": 38,
+   "region_loss_peaked": 0.02420994667489853,
+   "region_se_peaked": 0.00782129422438053,
+   "region_loss_flat": 0.2533333333333333,
+   "region_se_flat": 0.03551108329855676,
+   "total_peaked": 0.008852342096161502,
+   "total_peaked_se": 0.002859848187139337,
+   "total_flat": 0.19021271182375898,
+   "total_flat_se": 0.026663129423754785,
+   "dE_max": 0.001614485609637284,
+   "dE_median": 4.996495437392667e-05
+  }
+ }
+}
